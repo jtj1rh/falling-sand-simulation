@@ -51,7 +51,7 @@ Here are the rules the simulation will follow:
 1. Clone the repository:
 
 ```powershell
-git clone https://github.com/klaus-001/falling-sand-simulation.git
+git clone https://github.com/jtj1rh/falling-sand-simulation.git
 ```
 
 2. Install dependecies:
